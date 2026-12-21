@@ -13,7 +13,8 @@
 
 #define X_CTL_W &kp LC(W)
 #define X_SAVE  &kp CMD(S)
-#define X_ALL   &kp CMD(A)
+// #define X_ALL   &kp CMD(A) // macro d’orgine pour tout sélectionner 
+#define X_ALL   &kp LA(TAB) // macro modifiée pour changer de fenêtre
 
 /**
  * Arsenik Symbols:
