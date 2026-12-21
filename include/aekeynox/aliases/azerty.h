@@ -32,7 +32,9 @@
 
 #define X_CTL_W &kp LC(Z)
 #define X_SAVE  &kp CMD(S)
-#define X_ALL   &kp CMD(Q)
+// #define X_ALL   &kp CMD(Q) // version d’origine pour tout sélectionner
+#define X_ALL   &kp LA(TAB) // macro modifiée pour changer de fenêtre
+
 
 /**
  * Diacritics
